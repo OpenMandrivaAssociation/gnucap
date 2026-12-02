@@ -4,10 +4,10 @@
 Summary:	A general purpose circuit simulator
 Name:		gnucap
 Version:	20210107
-Release:	1
+Release:	2
 License:	GPLv2+
 Group:		Development/Other
-Url:		https://www.gnucap.org
+Url:		http://www.gnucap.org/dokuwiki/doku.php?id=gnucap:start
 Source0:  https://git.savannah.gnu.org/cgit/gnucap.git/snapshot/gnucap-%{version}.tar.gz
 #Source0:	http://www.gnucap.org/devel/%{name}-%{filever}.tar.bz2
 Patch0: gnucap-fix-install-dirs-openmandriva.patch
